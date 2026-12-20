@@ -1283,8 +1283,13 @@
     {
       "version": "1.21.0",
       "releasedAt": "2026-11-27T23:10:25.312Z",
-      "commitSha": "bfc18c33e2f5cf6ecf17521514cb38e22b1cd19a",
-      "releaseCommitSha": "bfc18c33e2f5cf6ecf17521514cb38e22b1cd19a",
+      "entries": []
+    },
+    {
+      "version": "1.22.0",
+      "releasedAt": "2026-12-20T10:13:37.326Z",
+      "commitSha": "896af66ee379b31c9a25ce329de7f61dae628ece",
+      "releaseCommitSha": "896af66ee379b31c9a25ce329de7f61dae628ece",
       "entries": []
     }
   ]
