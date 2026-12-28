@@ -25,6 +25,26 @@ All notable changes to **davesandersofficial.com** are documented in this file.
 
 _Nothing yet._
 
+## [0.18.0] - 2026-12-28
+
+This release opens your account area and rebuilds sign-in. You can now manage your profile, preferences and security in one place, sign in with a passkey, and see how strong a new password is as you type. Additionally, more visual polish and changes were completed across the whole site.
+
+### Added
+
+- **User account** — A new account area brings Overview, Profile, Preferences and Security together in one place. Update your personal details and e-mail addresses, including a secondary e-mail, and find any setting quickly with the built-in search.
+- **Security settings** — Change your password, enable two-factor verification and get new recovery codes. You can also see every device you are signed in on and sign out of any of them, link or unlink social accounts, and secure your whole account with one button if something looks wrong.
+- **Sign in with a passkey** — Sign in with a passkey kept on your PC, phone, security key or password manager, with no password to type. Add, rename and remove your passkeys in Security, and go fully passwordless if you like.
+- **Password strength meter** — Forms for setting a password now include a strength indicator, which shows how strong the password is as you type, with short tips on what makes the password vulnerable and how to improve it.
+- **Synchronized preferences** — Color theme, scrolling, time and language preferences are synchronized with your account and follow you to every device you sign in on. Each preference can be individually reset to its default setting.
+
+### Changed
+
+- **Reworked sign-in** — Sign-in now walks you through any extra required step in a single interface: two-factor verification, setting up 2FA, confirming your e-mail, accepting updated Terms or choosing a new password. Links from our e-mails (password reset, e-mail confirmation, account recovery) always take you to the right section with a detailed explanation.
+
+### Fixed
+
+- **Visual polish and fixes** — Dialogs and sign-in cards now share one layout, with short notes under the buttons. Clicking outside a dialog now closes it. Pages without a language in the address now open in English, section tips gained a hint, and many smaller layout, spacing and wording fixes landed across the site.
+
 ## [0.15.1] - 2026-09-28
 
 ### Added
@@ -141,7 +161,8 @@ This release brings a massive visual overhaul. The whole site is being polished,
 
 - **Official launch of the Changelog section** — A fully automated release pipeline with a window into GitHub. Entries now carry an author, notes, a publisher, and a general summary.
 
-[Unreleased]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.15.1...HEAD
+[Unreleased]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.0...HEAD
+[0.18.0]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.15.1...v0.18.0
 [0.15.1]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.15.0...v0.15.1
 [0.15.0]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.13.1...v0.15.0
 [0.13.1]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.12.0...v0.13.1

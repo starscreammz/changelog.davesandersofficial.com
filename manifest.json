@@ -814,9 +814,166 @@
     {
       "version": "0.16.0",
       "releasedAt": "2026-11-05T16:33:06.021Z",
-      "commitSha": "cc6d7d40c49cc88b77ece9ea3077dc44602feff0",
-      "releaseCommitSha": "cc6d7d40c49cc88b77ece9ea3077dc44602feff0",
       "entries": []
+    },
+    {
+      "version": "0.18.0",
+      "releasedAt": "2026-12-28T19:41:43.125Z",
+      "commitSha": "2966324142557b080c578ea78377ea6aedb3049a",
+      "releaseCommitSha": "2966324142557b080c578ea78377ea6aedb3049a",
+      "publisher": {
+        "name": "dso-changelog-publisher",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/3992450?v=4",
+        "profileUrl": "https://github.com/apps/dso-changelog-publisher",
+        "provider": "github",
+        "providerUserId": "291628658"
+      },
+      "summary": {
+        "en": "This release opens your account area and rebuilds sign-in. You can now manage your profile, preferences and security in one place, sign in with a passkey, and see how strong a new password is as you type. Additionally, more visual polish and changes were completed across the whole site.",
+        "cs": "Toto vydání otevírá váš účet a přináší přepracované přihlášení. Profil, předvolby i zabezpečení nyní spravujete na jednom místě, můžete se přihlásit přístupovým klíčem a při psaní nového hesla hned vidíte, jak je silné. Současně bylo provedeno několik vizuálních změn a úprav napříč celým webem."
+      },
+      "entries": [
+        {
+          "slug": "account-area",
+          "category": "feature",
+          "title": {
+            "en": "User account",
+            "cs": "Uživatelský účet"
+          },
+          "body": {
+            "en": "A new account area brings Overview, Profile, Preferences and Security together in one place. Update your personal details and e-mail addresses, including a secondary e-mail, and find any setting quickly with the built-in search.",
+            "cs": "Nová sekce účtu spojuje přehled, profil, předvolby a zabezpečení na jednom místě. Upravíte v ní osobní údaje i e-mailové adresy včetně sekundárního e-mailu a díky vyhledávání rychle najdete jakékoli nastavení."
+          },
+          "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        },
+        {
+          "slug": "account-security",
+          "category": "feature",
+          "title": {
+            "en": "Security settings",
+            "cs": "Nastavení zabezpečení"
+          },
+          "body": {
+            "en": "Change your password, enable two-factor verification and get new recovery codes. You can also see every device you are signed in on and sign out of any of them, link or unlink social accounts, and secure your whole account with one button if something looks wrong.",
+            "cs": "Změňte heslo, zapněte nebo vypněte dvoufázové ověření a vygenerujte nové kódy k obnovení. Nově si také můžete prohlédnout všechna zařízení, na kterých jste přihlášeni, odhlásit kterékoli z nich, přidat nebo odebrat sociální účty a jediným tlačítkem zabezpečit celý účet, pokud se vám něco nezdá."
+          },
+          "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        },
+        {
+          "slug": "passkeys",
+          "category": "feature",
+          "title": {
+            "en": "Sign in with a passkey",
+            "cs": "Přihlášení přístupovým klíčem"
+          },
+          "body": {
+            "en": "Sign in with a passkey kept on your PC, phone, security key or password manager, with no password to type. Add, rename and remove your passkeys in Security, and go fully passwordless if you like.",
+            "cs": "Nově se můžete přihlásit přístupovým klíčem uloženým v počítači, telefonu, na bezpečnostním klíči nebo ve správci hesel, bez psaní hesla. Klíče přidáte, přejmenujete i odeberete v sekci Zabezpečení, a pokud nemáte hesla v lásce, můžete heslo zcela odebrat."
+          },
+          "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        },
+        {
+          "slug": "password-strength-meter",
+          "category": "feature",
+          "title": {
+            "en": "Password strength meter",
+            "cs": "Ukazatel síly hesla"
+          },
+          "body": {
+            "en": "Forms for setting a password now include a strength indicator, which shows how strong the password is as you type, with short tips on what makes the password vulnerable and how to improve it.",
+            "cs": "Formuláře pro nastavení hesla nově obsahují indikátor zobrazující sílu hesla společně s krátkými tipy, co heslo činí zranitelným a jak ho vylepšit."
+          },
+          "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        },
+        {
+          "slug": "polish-and-fixes",
+          "category": "fix",
+          "title": {
+            "en": "Visual polish and fixes",
+            "cs": "Vizuální vylepšení a opravy"
+          },
+          "body": {
+            "en": "Dialogs and sign-in cards now share one layout, with short notes under the buttons. Clicking outside a dialog now closes it. Pages without a language in the address now open in English, section tips gained a hint, and many smaller layout, spacing and wording fixes landed across the site.",
+            "cs": "Dialogy a přihlašovací karty nyní sdílejí jednotné rozložení s krátkými poznámkami pod tlačítky. Dialog nově zavřete i kliknutím mimo něj. Stránky bez jazyka v adrese se otevírají v angličtině, tipy v sekcích dostaly nápovědu a napříč webem přibyla řada menších oprav rozložení, mezer a textů."
+          },
+          "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        },
+        {
+          "slug": "preferences-sync",
+          "category": "feature",
+          "title": {
+            "en": "Synchronized preferences",
+            "cs": "Synchronizace předvoleb"
+          },
+          "body": {
+            "en": "Color theme, scrolling, time and language preferences are synchronized with your account and follow you to every device you sign in on. Each preference can be individually reset to its default setting.",
+            "cs": "Barevné téma, scrolling, čas i jazyk se synchronizují s vaším účtem a provázejí vás na každém zařízení, kde se přihlásíte. Každou předvolbu lze individuálně resetovat na výchozí nastavení."
+          },
+          "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        },
+        {
+          "slug": "sign-in-rework",
+          "category": "improvement",
+          "title": {
+            "en": "Reworked sign-in",
+            "cs": "Přepracované přihlášení"
+          },
+          "body": {
+            "en": "Sign-in now walks you through any extra required step in a single interface: two-factor verification, setting up 2FA, confirming your e-mail, accepting updated Terms or choosing a new password. Links from our e-mails (password reset, e-mail confirmation, account recovery) always take you to the right section with a detailed explanation.",
+            "cs": "Přihlášení vás nyní v jediném rozhraní provede každým dalším krokem, který je vyžadován: dvoufázovým ověřením, jeho nastavením, potvrzením e-mailu, přijetím aktualizovaných podmínek nebo volbou nového hesla. Odkazy z našich e-mailů (obnovení hesla, potvrzení e-mailu, obnovení účtu) vás vždy nasměrují do správné sekce s podrobným vysvětlením."
+          },
+          "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        }
+      ]
     }
   ]
 }
