@@ -25,7 +25,17 @@ All notable changes to **davesandersofficial.com** are documented in this file.
 
 _Nothing yet._
 
+## [0.18.2] - 2026-12-31
+
+This release gives you more control over your data. Your self-service portal has a new Privacy section, where you can manage cookies and request the deletion of your account. The deletion process also informs the user about the scheduled date of deletion and provides means of stopping the action if the user changes their mind or the request was submitted accidentally.
+
+### Added
+
+- **Delete your account** — Your account has a new Privacy page, where you can manage cookies and delete your account. Before deletion completes, you have time to change your mind: you can stop it after signing in again, or by using the link sent to your email.
+
 ## [0.18.1] - 2026-12-31
+
+This release opens a data privacy section and describes in detail how we handle your data. The new section explains in plain language what we store about you, why and for how long, who processes it for us, and what rights you have.
 
 ### Added
 
@@ -167,7 +177,8 @@ This release brings a massive visual overhaul. The whole site is being polished,
 
 - **Official launch of the Changelog section** — A fully automated release pipeline with a window into GitHub. Entries now carry an author, notes, a publisher, and a general summary.
 
-[Unreleased]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.1...HEAD
+[Unreleased]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.2...HEAD
+[0.18.2]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.1...v0.18.2
 [0.18.1]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.0...v0.18.1
 [0.18.0]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.15.1...v0.18.0
 [0.15.1]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.15.0...v0.15.1

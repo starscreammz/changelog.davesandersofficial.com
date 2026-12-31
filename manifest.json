@@ -976,14 +976,16 @@
     {
       "version": "0.18.1",
       "releasedAt": "2026-12-31T13:51:46.946Z",
-      "commitSha": "66fdd3c8de1d70c0f5544a123c2eedd3a8b4423b",
-      "releaseCommitSha": "66fdd3c8de1d70c0f5544a123c2eedd3a8b4423b",
       "publisher": {
         "name": "dso-changelog-publisher",
         "avatarUrl": "https://avatars.githubusercontent.com/in/3992450?v=4",
         "profileUrl": "https://github.com/apps/dso-changelog-publisher",
         "provider": "github",
         "providerUserId": "291628658"
+      },
+      "summary": {
+        "en": "This release opens a data privacy section and describes in detail how we handle your data. The new section explains in plain language what we store about you, why and for how long, who processes it for us, and what rights you have.",
+        "cs": "Toto vydání přidává sekci zásad o ochraně soukromí a detailně popisuje, jak nakládáme s vašimi údaji. Nová sekce srozumitelně vysvětluje, co o vás ukládáme, proč a jak dlouho, kdo údaje pro nás zpracovává a jaká má uživatel práva."
       },
       "entries": [
         {
@@ -998,6 +1000,45 @@
             "cs": "Web má nově vlastní stránku se zásadami ochrany osobních údajů. Dočtete se na ní, jaké údaje ukládáme, proč a jak dlouho, kdo je pro nás zpracovává a co se stane, když svůj účet smažete."
           },
           "commit": "8e76c338abeafcabf266bf47cfe5060b16635ded",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.18.2",
+      "releasedAt": "2026-12-31T17:38:15.777Z",
+      "commitSha": "6b567e182cf143a5b42f7ff90681c045eb304c8d",
+      "releaseCommitSha": "6b567e182cf143a5b42f7ff90681c045eb304c8d",
+      "publisher": {
+        "name": "dso-changelog-publisher",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/3992450?v=4",
+        "profileUrl": "https://github.com/apps/dso-changelog-publisher",
+        "provider": "github",
+        "providerUserId": "291628658"
+      },
+      "summary": {
+        "en": "This release gives you more control over your data. Your self-service portal has a new Privacy section, where you can manage cookies and request the deletion of your account. The deletion process also informs the user about the scheduled date of deletion and provides means of stopping the action if the user changes their mind or the request was submitted accidentally.",
+        "cs": "Toto vydání vám dává větší kontrolu nad vašimi údaji. Ve svém portálu pro samoobsluhu nově naleznete sekci Soukromí, kde můžete spravovat své cookies a také zažádat o smazání svého účtu. Proces smazání také uživatele informuje o datu, na kdy je smazání naplánováno, a o možnosti, jak proces zrušit v případě, že uživatel změní názor nebo se jednalo o omyl."
+      },
+      "entries": [
+        {
+          "slug": "account-deletion",
+          "category": "feature",
+          "title": {
+            "en": "Delete your account",
+            "cs": "Smazání účtu"
+          },
+          "body": {
+            "en": "Your account has a new Privacy page, where you can manage cookies and delete your account. Before deletion completes, you have time to change your mind: you can stop it after signing in again, or by using the link sent to your email.",
+            "cs": "Ve svém samoobslužném portálu najdete novou stránku Soukromí. Můžete na ní spravovat cookies a požádat o smazání svého účtu. Do doby, než je účet trvale smazán, má uživatel stále možnost akci zrušit: smazání zastavíte po opětovném přihlášení nebo pomocí odkazu zaslaného e-mailem."
+          },
+          "commit": "9695bc817fbbd7f60747b9790a98edeb4a3a8a35",
           "author": {
             "name": "David Sanders",
             "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
