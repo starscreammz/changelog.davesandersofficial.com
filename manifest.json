@@ -819,8 +819,6 @@
     {
       "version": "0.18.0",
       "releasedAt": "2026-12-28T19:41:43.125Z",
-      "commitSha": "2966324142557b080c578ea78377ea6aedb3049a",
-      "releaseCommitSha": "2966324142557b080c578ea78377ea6aedb3049a",
       "publisher": {
         "name": "dso-changelog-publisher",
         "avatarUrl": "https://avatars.githubusercontent.com/in/3992450?v=4",
@@ -965,6 +963,41 @@
             "cs": "Přihlášení vás nyní v jediném rozhraní provede každým dalším krokem, který je vyžadován: dvoufázovým ověřením, jeho nastavením, potvrzením e-mailu, přijetím aktualizovaných podmínek nebo volbou nového hesla. Odkazy z našich e-mailů (obnovení hesla, potvrzení e-mailu, obnovení účtu) vás vždy nasměrují do správné sekce s podrobným vysvětlením."
           },
           "commit": "308bacd5da529ded51f7a95c3dda623c5249d144",
+          "author": {
+            "name": "David Sanders",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",
+            "profileUrl": "https://github.com/starscreammz",
+            "provider": "github",
+            "providerUserId": "29749232"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.18.1",
+      "releasedAt": "2026-12-31T13:51:46.946Z",
+      "commitSha": "66fdd3c8de1d70c0f5544a123c2eedd3a8b4423b",
+      "releaseCommitSha": "66fdd3c8de1d70c0f5544a123c2eedd3a8b4423b",
+      "publisher": {
+        "name": "dso-changelog-publisher",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/3992450?v=4",
+        "profileUrl": "https://github.com/apps/dso-changelog-publisher",
+        "provider": "github",
+        "providerUserId": "291628658"
+      },
+      "entries": [
+        {
+          "slug": "privacy-policy",
+          "category": "feature",
+          "title": {
+            "en": "Privacy Policy",
+            "cs": "Zásady ochrany osobních údajů"
+          },
+          "body": {
+            "en": "The site now has its own Privacy Policy page. It explains what data we store, why and for how long, who processes it for us, and what happens when you delete your account.",
+            "cs": "Web má nově vlastní stránku se zásadami ochrany osobních údajů. Dočtete se na ní, jaké údaje ukládáme, proč a jak dlouho, kdo je pro nás zpracovává a co se stane, když svůj účet smažete."
+          },
+          "commit": "8e76c338abeafcabf266bf47cfe5060b16635ded",
           "author": {
             "name": "David Sanders",
             "avatarUrl": "https://avatars.githubusercontent.com/u/29749232?v=4",

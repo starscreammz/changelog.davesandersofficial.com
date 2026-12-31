@@ -25,6 +25,12 @@ All notable changes to **davesandersofficial.com** are documented in this file.
 
 _Nothing yet._
 
+## [0.18.1] - 2026-12-31
+
+### Added
+
+- **Privacy Policy** — The site now has its own Privacy Policy page. It explains what data we store, why and for how long, who processes it for us, and what happens when you delete your account.
+
 ## [0.18.0] - 2026-12-28
 
 This release opens your account area and rebuilds sign-in. You can now manage your profile, preferences and security in one place, sign in with a passkey, and see how strong a new password is as you type. Additionally, more visual polish and changes were completed across the whole site.
@@ -161,7 +167,8 @@ This release brings a massive visual overhaul. The whole site is being polished,
 
 - **Official launch of the Changelog section** — A fully automated release pipeline with a window into GitHub. Entries now carry an author, notes, a publisher, and a general summary.
 
-[Unreleased]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.0...HEAD
+[Unreleased]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.1...HEAD
+[0.18.1]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.18.0...v0.18.1
 [0.18.0]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.15.1...v0.18.0
 [0.15.1]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.15.0...v0.15.1
 [0.15.0]: https://github.com/StarScreammZ/changelog.davesandersofficial.com/compare/v0.13.1...v0.15.0
